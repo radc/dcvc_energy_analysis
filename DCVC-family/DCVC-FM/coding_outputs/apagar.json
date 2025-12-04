@@ -1,0 +1,78 @@
+{
+  "UVG": {
+    "Beauty_1920x1080_120": {
+      "000": {
+        "frame_pixel_num": 2073600,
+        "i_frame_num": 19,
+        "p_frame_num": 581,
+        "ave_i_frame_bpp": 0.009184,
+        "ave_i_frame_psnr": 31.825750,
+        "ave_i_frame_msssim": 0.000000,
+        "test_time": 352.217100,
+        "ave_p_frame_bpp": 0.000526,
+        "ave_p_frame_psnr": 30.528754,
+        "ave_p_frame_msssim": 0.000000,
+        "ave_all_frame_bpp": 0.000800,
+        "ave_all_frame_psnr": 30.569826,
+        "ave_all_frame_msssim": 0.000000,
+        "ds_name": "UVG",
+        "seq": "Beauty_1920x1080_120",
+        "rate_idx": 0
+      },
+      "001": {
+        "frame_pixel_num": 2073600,
+        "i_frame_num": 19,
+        "p_frame_num": 581,
+        "ave_i_frame_bpp": 0.019216,
+        "ave_i_frame_psnr": 33.372496,
+        "ave_i_frame_msssim": 0.000000,
+        "test_time": 351.893508,
+        "ave_p_frame_bpp": 0.001752,
+        "ave_p_frame_psnr": 32.761667,
+        "ave_p_frame_msssim": 0.000000,
+        "ave_all_frame_bpp": 0.002305,
+        "ave_all_frame_psnr": 32.781010,
+        "ave_all_frame_msssim": 0.000000,
+        "ds_name": "UVG",
+        "seq": "Beauty_1920x1080_120",
+        "rate_idx": 1
+      },
+      "002": {
+        "frame_pixel_num": 2073600,
+        "i_frame_num": 19,
+        "p_frame_num": 581,
+        "ave_i_frame_bpp": 0.041841,
+        "ave_i_frame_psnr": 34.132634,
+        "ave_i_frame_msssim": 0.000000,
+        "test_time": 352.034538,
+        "ave_p_frame_bpp": 0.006412,
+        "ave_p_frame_psnr": 33.852927,
+        "ave_p_frame_msssim": 0.000000,
+        "ave_all_frame_bpp": 0.007534,
+        "ave_all_frame_psnr": 33.861784,
+        "ave_all_frame_msssim": 0.000000,
+        "ds_name": "UVG",
+        "seq": "Beauty_1920x1080_120",
+        "rate_idx": 2
+      },
+      "003": {
+        "frame_pixel_num": 2073600,
+        "i_frame_num": 19,
+        "p_frame_num": 581,
+        "ave_i_frame_bpp": 0.274133,
+        "ave_i_frame_psnr": 35.310223,
+        "ave_i_frame_msssim": 0.000000,
+        "test_time": 352.097278,
+        "ave_p_frame_bpp": 0.029631,
+        "ave_p_frame_psnr": 34.358625,
+        "ave_p_frame_msssim": 0.000000,
+        "ave_all_frame_bpp": 0.037374,
+        "ave_all_frame_psnr": 34.388759,
+        "ave_all_frame_msssim": 0.000000,
+        "ds_name": "UVG",
+        "seq": "Beauty_1920x1080_120",
+        "rate_idx": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "frame_pixel_num": 2073600,
+  "i_frame_num": 19,
+  "p_frame_num": 581,
+  "ave_i_frame_bpp": 0.04128309779077323,
+  "ave_i_frame_psnr": 34.130300744042565,
+  "ave_i_frame_msssim": 0.0,
+  "test_time": 91.17664432525635,
+  "ave_p_frame_bpp": 0.0076429195618452645,
+  "ave_p_frame_psnr": 33.95583872494766,
+  "ave_p_frame_msssim": 0.0,
+  "ave_all_frame_bpp": 0.008708191872427983,
+  "ave_all_frame_psnr": 33.961363355552336,
+  "ave_all_frame_msssim": 0.0
+}

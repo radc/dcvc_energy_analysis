@@ -1,0 +1,18 @@
+{
+  "cmd": "sh launch_energy.sh",
+  "gpu_index": 0,
+  "interval_s": 0.05,
+  "baseline_W": 18.8796575,
+  "baseline_seconds": 10.0,
+  "baseline_csv": "results/baseline_wrap_gpu0_20251030_215321.csv",
+  "return_code": 0,
+  "wall_time_s": 1411.7495770454407,
+  "energy_J": 380591.5268702302,
+  "energy_Wh": 105.71986857506394,
+  "avg_power_W": 269.5885538473088,
+  "power_csv": "results/power_wrap_gpu0_20251030_215321.csv",
+  "stdout_log": null,
+  "stderr_log": null,
+  "samples_count": 56352,
+  "timestamp": "20251030_215321"
+}
